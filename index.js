@@ -50,7 +50,7 @@ app.post("/register", (req, res) => {
   let body = req.body;
   userModel
     .create(body)
-    .then(() => console.log("user Registered"))
+    .then(() => res.send("user Registered"))
     .catch((err) => console.log(err));
 });
 
